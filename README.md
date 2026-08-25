@@ -32,7 +32,7 @@
 
 B.E. student specializing in **Artificial Intelligence and Machine Learning** at CMR Institute of Technology, with a strong interest in **AI/ML and Full-Stack Development**.
 
-I enjoy learning by building practical applications and exploring how different parts of a system work together — from frontend interfaces and REST APIs to databases and backend services.
+I enjoy learning by building practical applications and exploring how different parts of a system work together, from frontend interfaces and REST APIs to databases and backend services.
 
 - Strong foundation in **C, Python, Java, and core programming concepts**
 - Experience building applications with **React, Node.js, Express.js, and MongoDB**
@@ -75,7 +75,7 @@ I enjoy learning by building practical applications and exploring how different 
 
 ## Featured Project
 
-### ThinkBoard — Full-Stack Note Management Application
+### ThinkBoard
 
 ThinkBoard is a modern **MERN-based note management application** built to provide a simple and intuitive way to create, view, edit, and delete personal notes. It uses a React frontend connected to a RESTful Express.js backend, with MongoDB and Mongoose handling persistent data. The application also includes responsive UI components, toast notifications, and **Upstash Redis-powered rate limiting** for improved API reliability.
 
@@ -83,7 +83,7 @@ ThinkBoard is a modern **MERN-based note management application** built to provi
 
 **Future Improvements:** User authentication, personalized note collections, note search and filtering, tags and categories, pinned and archived notes, rich-text editing, and AI-powered features.
 
-**GitHub:** [View Repository](https://github.com/MinalVP0824/ThinkBoard)
+**Links:** [GitHub Repository](https://github.com/MinalVP0824/ThinkBoard) | [Live Demo](https://thinkboard-d9wd.onrender.com/)
 
 ---
 
@@ -93,8 +93,8 @@ ThinkBoard is a modern **MERN-based note management application** built to provi
 |---|---|
 | **Industrial Certified Internship in Artificial Intelligence** | AICTSD |
 | **Learn Python Programming Masterclass** | Udemy |
-| **Master Java Programming — Complete Beginner to Advanced** | Udemy |
-| **EF SET English Proficiency Certificate — C2** | EF SET |
+| **Master Java Programming: Complete Beginner to Advanced** | Udemy |
+| **EF SET English Proficiency Certificate: C2** | EF SET |
 
 ---
 
