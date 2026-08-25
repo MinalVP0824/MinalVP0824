@@ -1,27 +1,28 @@
+
 <div align="center">
 
 <!-- ═══════════════════ HEADER ═══════════════════ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24&height=200&section=header&text=Minal%20Venkatesha%20Poppur&fontSize=44&fontColor=fff&animation=twinkling&fontAlignY=36&desc=AI%2FML%20%7C%20Full-Stack%20Development&descAlignY=58&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0905,50:241A05,100:6B4F0A&height=200&section=header&text=Minal%20Venkatesha%20Poppur&fontSize=44&fontColor=FFF3B0&animation=twinkling&fontAlignY=36&desc=AI%2FML%20%7C%20Full-Stack%20Development&descAlignY=58&descSize=18&descColor=FFD54A" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=AIML+Student+%40+CMRIT;Aspiring+AI%2FML+Engineer;Full-Stack+Developer+in+Progress;Building+Projects+%26+Learning+Every+Day" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=FFD54A&center=true&vCenter=true&width=650&lines=AIML+Student+%40+CMRIT;Aspiring+AI%2FML+Engineer;Full-Stack+Developer+in+Progress;Building+Projects+%26+Learning+Every+Day" />
 
 <br>
 
 <a href="https://www.linkedin.com/in/minal-venkatesha-b45805388">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-FFD54A?style=flat-square&logo=linkedin&logoColor=111111"/>
 </a>
 
 <a href="mailto:minal.aiml24@cmrit.ac.in">
-<img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact-FFB300?style=flat-square&logo=gmail&logoColor=111111"/>
 </a>
 
 <a href="https://leetcode.com/u/MinalVP/">
-<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFD54A?style=flat-square&logo=leetcode&logoColor=111111"/>
 </a>
 
 <a href="https://github.com/MinalVP0824">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Profile-FFF3B0?style=flat-square&logo=github&logoColor=111111"/>
 </a>
 
 </div>
@@ -56,8 +57,8 @@ I enjoy learning by building practical applications and exploring how different 
 <img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" />
 </p>
 
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![DaisyUI](https://img.shields.io/badge/DaisyUI-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-FFD54A?style=for-the-badge&logo=tailwindcss&logoColor=111111)
+![DaisyUI](https://img.shields.io/badge/DaisyUI-FFB300?style=for-the-badge&logo=daisyui&logoColor=111111)
 
 ### Backend & Databases
 
@@ -106,3 +107,7 @@ Building     → Full-Stack Applications
 Exploring    → Artificial Intelligence & Machine Learning
 Improving    → Problem Solving & Software Development
 Goal         → AI/ML Engineer + Full-Stack Developer
+````
+
+```
+```
