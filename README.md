@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <!-- ═══════════════════ HEADER ═══════════════════ -->
@@ -33,10 +32,11 @@
 
 B.E. student specializing in **Artificial Intelligence and Machine Learning** at CMR Institute of Technology, with a strong interest in **AI/ML and Full-Stack Development**.
 
-I enjoy learning by building practical applications and exploring how different parts of a system work together, from frontend interfaces and REST APIs to databases and backend services.
+I enjoy learning by building practical applications and exploring how different parts of a system work together, from machine learning pipelines to frontend interfaces, REST APIs, databases and backend services.
 
 - Strong foundation in **C, Python, Java, and core programming concepts**
 - Experience building applications with **React, Node.js, Express.js, and MongoDB**
+- Built an end-to-end ML pipeline with **LightGBM and Transformers** for the **Amazon ML Challenge 2026**, ranking **4th of 49 teams** in college
 - Currently exploring **MERN Stack, JavaScript, DBMS, Algorithms, and DSA**
 - Interested in combining **AI/ML with modern web applications**
 - Current CGPA: **9.14**
@@ -66,6 +66,18 @@ I enjoy learning by building practical applications and exploring how different 
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" />
 </p>
 
+### Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" />
+</p>
+
+![Pandas](https://img.shields.io/badge/Pandas-FFD54A?style=for-the-badge&logo=pandas&logoColor=111111)
+![NumPy](https://img.shields.io/badge/NumPy-FFB300?style=for-the-badge&logo=numpy&logoColor=111111)
+![LightGBM](https://img.shields.io/badge/LightGBM-FFD54A?style=for-the-badge&logoColor=111111)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFB300?style=for-the-badge&logo=huggingface&logoColor=111111)
+![Kaggle](https://img.shields.io/badge/Kaggle-FFD54A?style=for-the-badge&logo=kaggle&logoColor=111111)
+
 ### Tools
 
 <p>
@@ -74,7 +86,17 @@ I enjoy learning by building practical applications and exploring how different 
 
 ---
 
-## Featured Project
+## Featured Projects
+
+### Business Entity Resolution (Amazon ML Challenge 2026)
+
+A machine learning pipeline that finds which business records from three independent, noisy data sources refer to the same real-world business, across **10M+ records** with typos, abbreviations, Indian scripts, missing addresses and an unseen country in the test set. It combines rule-based text normalization, **9 complementary blocking passes**, a **two-stage LightGBM model** that also filters candidates down to about **5 per business at 96% recall**, and a **fine-tuned MiniLM cross-encoder** that re-ranks the top matches.
+
+**Result:** F0.5 score improved from **0.909 to 0.951**; ranked **4th of 49 teams** in college (team Pink Pixels, with Manvitha Suresh).
+
+**Tech Stack:** `Python` `Pandas` `NumPy` `LightGBM` `PyTorch` `Hugging Face Transformers` `RapidFuzz` `Kaggle GPUs`
+
+**Links:** [GitHub Repository](https://github.com/MinalVP0824/Business-Entity-Resolution)
 
 ### ThinkBoard
 
@@ -103,11 +125,8 @@ ThinkBoard is a modern **MERN-based note management application** built to provi
 
 ```text
 Learning     → MERN Stack, JavaScript, DBMS, DSA
-Building     → Full-Stack Applications
+Building     → Full-Stack Applications and ML Pipelines
 Exploring    → Artificial Intelligence & Machine Learning
 Improving    → Problem Solving & Software Development
 Goal         → AI/ML Engineer + Full-Stack Developer
-````
-
-```
 ```
