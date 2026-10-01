@@ -88,6 +88,14 @@ I enjoy learning by building practical applications and exploring how different 
 
 ## Featured Projects
 
+### PantryPal
+
+PantryPal is a full-stack **AI-powered recipe generator and meal planning app**. Users enter the ingredients they have on hand along with cuisine and dietary preferences, and an LLM (via the Groq API) generates a complete, structured recipe in real time, scaled dynamically to any serving size. Logged-in users can save recipes, build a weekly meal plan across breakfast, lunch and dinner, and get an automatically merged grocery list from everything they've planned. The app features a custom hand-built design system (vintage recipe-card aesthetic with hand-drawn SVG illustrations, custom typography and a full light/dark theme), JWT-based authentication with soft-gating (guests can generate freely; an account is only required to save or plan), and is deployed as a single unified service.
+
+**Tech Stack:** `React` `Vite` `React Router` `Tailwind CSS` `Node.js` `Express.js` `MongoDB` `Mongoose` `JWT` `bcrypt` `Groq API (LLM)` `Axios` `React Hot Toast`
+
+**Links:** [GitHub Repository](https://github.com/MinalVP0824/PantryPal) | [Live Demo](https://pantrypal-17ve.onrender.com)
+
 ### Business Entity Resolution (Amazon ML Challenge 2026)
 
 A machine learning pipeline that finds which business records from three independent, noisy data sources refer to the same real-world business, across **10M+ records** with typos, abbreviations, Indian scripts, missing addresses and an unseen country in the test set. It combines rule-based text normalization, **9 complementary blocking passes**, a **two-stage LightGBM model** that also filters candidates down to about **5 per business at 96% recall**, and a **fine-tuned MiniLM cross-encoder** that re-ranks the top matches.
