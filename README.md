@@ -63,7 +63,7 @@ I enjoy learning by building practical applications and exploring how different 
 ### Backend & Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql&theme=dark" />
 </p>
 
 ### Machine Learning
@@ -87,6 +87,14 @@ I enjoy learning by building practical applications and exploring how different 
 ---
 
 ## Featured Projects
+
+### Afterword
+
+Afterword is an **agentic AI meeting assistant** that turns a meeting transcript into a summary, the decisions that were made, tasks with owners and deadlines, and follow-up points. Instead of guessing when something is left vague, the agent checks its own output: tasks with no clear owner ("someone should..."), fuzzy deadlines ("soon") or unclear actions ("look into it") become clarification questions, and if an answer is still vague, it asks again. It runs a **five-step loop** (extract, validate, clarify, update, reflect), converts spoken deadlines like "by Friday" into real dates, and crosses off follow-up points automatically once new answers settle them. The app includes JWT-based accounts with hashed passwords, private per-user meeting history, Markdown and PDF export, and a custom editorial-style interface with its own landing page.
+
+**Tech Stack:** `Python` `FastAPI` `Pydantic` `Groq API (LLM)` `React` `Vite` `Tailwind CSS` `MongoDB Atlas` `JWT` `PBKDF2` `dateparser` `Vercel` `Render`
+
+**Links:** [GitHub Repository](https://github.com/MinalVP0824/Afterword) | [Live Demo](https://afterword-nine.vercel.app)
 
 ### PantryPal
 
